@@ -3,20 +3,19 @@
 # Proyecto Final
 Repositorio para realizar la entrega de actividades ejercicio práctico X de la materia Administración de Servicios de Internet.
 
-## Integrantes del equipo
-* `<Ingresar nombre completo del alumn@ empezando por su apellido>`
-* `<Ingresar nombre completo del alumn@ empezando por su apellido>`
-* `<Ingresar nombre completo del alumn@ empezando por su apellido>`
+# Configuración de Servidores y VPN en Linux 🐧💻
 
-## Documentación solicitada
-- [ ] Requerimientos funcionales y no funcionales.
-- [ ] Diagrama de arquitectura para Producción con análisis de costos de implementación y mantenimiento.
-- [ ] Diagrama de arquitectura del ambiente de Desarrollo.
-- [ ] Bitácora con todas las configuraciones realizadas.
+Proyecto práctico enfocado en la administración de sistemas y redes, desarrollado como parte de la formación en Ingeniería en Computación en la UNAM.
 
-## Presentación
-Exposición de la resolución del caso práctico con demo de funcionamiento, agendada previamente en [Google Calendar](https://calendar.app.google/oZyqrAvYgA99oagu8) 
+### 🛠️ Tecnologías y Servicios Implementados
+*   **Sistemas Operativos:** Distribuciones basadas en Linux (Ubuntu/Debian).
+*   **Servicios de Red:** Configuración de servidor DNS (BIND9).
+*   **Seguridad:** Implementación de túneles VPN para conexiones seguras.
+*   **Infraestructura:** Despliegue de servidores web (Nginx) y sistemas de archivos en red (NFS).
+*   **Automatización:** Desarrollo de scripts en Bash (`.sh`) para la configuración y despliegue rápido de clientes y servidores.
 
+### 🎯 Objetivo del Proyecto
+Diseñar y desplegar una arquitectura de red segura, permitiendo la comunicación encriptada entre distintos nodos (clientes y servidores) y garantizando la disponibilidad de los servicios internos a través de resolución DNS local.
 ### Profesor
 *Ing. Angel Brito Segura*
 
